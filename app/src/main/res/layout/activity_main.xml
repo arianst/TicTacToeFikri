@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_dark"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <!-- LOGO -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="✕   ○"
+            android:textSize="54sp"
+            android:textStyle="bold"
+            android:textColor="@color/neon_violet"
+            android:layout_marginTop="55dp"/>
+
+        <!-- TITLE -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TIC TAC TOE"
+            android:textColor="@color/text_white"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.08"
+            android:layout_marginTop="12dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="X &amp; O ARENA"
+            android:textColor="@color/neon_pink"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.18"
+            android:layout_marginTop="5dp"/>
+
+        <!-- DESCRIPTION -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Challenge your mind and win the game!"
+            android:textColor="@color/text_secondary"
+            android:textSize="13sp"
+            android:gravity="center"
+            android:layout_marginTop="18dp"
+            android:layout_marginBottom="40dp"/>
+
+        <!-- PLAYER VS PLAYER -->
+        <Button
+            android:id="@+id/btnPvP"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="PLAYER VS PLAYER"
+            android:textColor="@color/text_white"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:backgroundTint="@color/neon_purple"/>
+
+        <!-- PLAYER VS COMPUTER -->
+        <Button
+            android:id="@+id/btnPvC"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:text="PLAYER VS COMPUTER"
+            android:textColor="@color/text_white"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:backgroundTint="@color/neon_violet"
+            android:layout_marginTop="18dp"/>
+
+        <!-- HISTORY -->
+        <Button
+            android:id="@+id/btnHistory"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="GAME HISTORY"
+            android:textColor="@color/text_white"
+            android:backgroundTint="@color/bg_card_light"
+            android:layout_marginTop="35dp"/>
+
+        <!-- SETTINGS -->
+        <Button
+            android:id="@+id/btnSettings"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="SETTINGS"
+            android:textColor="@color/text_white"
+            android:backgroundTint="@color/bg_card_light"
+            android:layout_marginTop="12dp"/>
+
+        <!-- ABOUT -->
+        <Button
+            android:id="@+id/btnAbout"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="ABOUT"
+            android:textColor="@color/text_white"
+            android:backgroundTint="@color/bg_card_light"
+            android:layout_marginTop="12dp"/>
+
+        <!-- FOOTER -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Developed by Fikri Ariansyah"
+            android:textColor="@color/text_secondary"
+            android:textSize="12sp"
+            android:layout_marginTop="45dp"
+            android:layout_marginBottom="20dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

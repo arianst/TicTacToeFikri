@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_dark"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="X &amp; O ARENA"
+            android:textColor="@color/neon_violet"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="PLAYER VS PLAYER"
+            android:textColor="@color/text_secondary"
+            android:textSize="14sp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="25dp"/>
+
+        <!-- SCOREBOARD -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:background="@color/bg_card"
+            android:padding="15dp">
+
+            <TextView
+                android:id="@+id/tvScoreX"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="X: 0"
+                android:textColor="@color/color_x"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:gravity="center"/>
+
+            <TextView
+                android:id="@+id/tvScoreDraw"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="DRAW: 0"
+                android:textColor="@color/text_white"
+                android:textSize="16sp"
+                android:gravity="center"/>
+
+            <TextView
+                android:id="@+id/tvScoreO"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="O: 0"
+                android:textColor="@color/color_o"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:gravity="center"/>
+
+        </LinearLayout>
+
+        <!-- GAME STATUS -->
+        <TextView
+            android:id="@+id/tvStatus"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:gravity="center"
+            android:text="PLAYER X'S TURN"
+            android:textColor="@color/neon_pink"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="15dp"/>
+
+        <!-- GAME BOARD ROW 1 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/cell0"
+                android:layout_width="0dp"
+                android:layout_height="95dp"
+                android:layout_weight="1"
+                android:layout_margin="4dp"
+                android:textSize="38sp"
+                android:textStyle="bold"
+                android:textColor="@color/color_x"
+                android:backgroundTint="@color/bg_card_light"
+                android:minWidth="0dp"
+                android:insetLeft="0dp"
+                android:insetRight="0dp"/>
+
+            <Button
+                android:id="@+id/cell1"
+                android:layout_width="0dp"
+                android:layout_height="95dp"
+                android:layout_weight="1"
+                android:layout_margin="4dp"
+                android:textSize="38sp"
+                android:textStyle="bold"
+                android:textColor="@color/color_x"
+                android:backgroundTint="@color/bg_card_light"
+                android:minWidth="0dp"
+                android:insetLeft="0dp"
+                android:insetRight="0dp"/>
+
+            <Button
+                android:id="@+id/cell2"
+                android:layout_width="0dp"
+                android:layout_height="95dp"
+                android:layout_weight="1"
+                android:layout_margin="4dp"
+                android:textSize="38sp"
+                android:textStyle="bold"
+                android:textColor="@color/color_x"
+                android:backgroundTint="@color/bg_card_light"
+                android:minWidth="0dp"
+                android:insetLeft="0dp"
+                android:insetRight="0dp"/>
+
+        </LinearLayout>
+
+        <!-- GAME BOARD ROW 2 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/cell3"
+                android:layout_width="0dp"
+                android:layout_height="95dp"
+                android:layout_weight="1"
+                android:layout_margin="4dp"
+                android:textSize="38sp"
+                android:textStyle="bold"
+                android:backgroundTint="@color/bg_card_light"
+                android:minWidth="0dp"
+                android:insetLeft="0dp"
+                android:insetRight="0dp"/>
+
+            <Button
+                android:id="@+id/cell4"
+                android:layout_width="0dp"
+                android:layout_height="95dp"
+                android:layout_weight="1"
+                android:layout_margin="4dp"
+                android:textSize="38sp"
+                android:textStyle="bold"
+                android:backgroundTint="@color/bg_card_light"
+                android:minWidth="0dp"
+                android:insetLeft="0dp"
+                android:insetRight="0dp"/>
+
+            <Button
+                android:id="@+id/cell5"
+                android:layout_width="0dp"
+                android:layout_height="95dp"
+                android:layout_weight="1"
+                android:layout_margin="4dp"
+                android:textSize="38sp"
+                android:textStyle="bold"
+                android:backgroundTint="@color/bg_card_light"
+                android:minWidth="0dp"
+                android:insetLeft="0dp"
+                android:insetRight="0dp"/>
+
+        </LinearLayout>
+
+        <!-- GAME BOARD ROW 3 -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/cell6"
+                android:layout_width="0dp"
+                android:layout_height="95dp"
+                android:layout_weight="1"
+                android:layout_margin="4dp"
+                android:textSize="38sp"
+                android:textStyle="bold"
+                android:backgroundTint="@color/bg_card_light"
+                android:minWidth="0dp"
+                android:insetLeft="0dp"
+                android:insetRight="0dp"/>
+
+            <Button
+                android:id="@+id/cell7"
+                android:layout_width="0dp"
+                android:layout_height="95dp"
+                android:layout_weight="1"
+                android:layout_margin="4dp"
+                android:textSize="38sp"
+                android:textStyle="bold"
+                android:backgroundTint="@color/bg_card_light"
+                android:minWidth="0dp"
+                android:insetLeft="0dp"
+                android:insetRight="0dp"/>
+
+            <Button
+                android:id="@+id/cell8"
+                android:layout_width="0dp"
+                android:layout_height="95dp"
+                android:layout_weight="1"
+                android:layout_margin="4dp"
+                android:textSize="38sp"
+                android:textStyle="bold"
+                android:backgroundTint="@color/bg_card_light"
+                android:minWidth="0dp"
+                android:insetLeft="0dp"
+                android:insetRight="0dp"/>
+
+        </LinearLayout>
+
+        <!-- BUTTON RESET ROUND -->
+        <Button
+            android:id="@+id/btnResetRound"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="PLAY AGAIN"
+            android:textColor="@color/text_white"
+            android:textStyle="bold"
+            android:backgroundTint="@color/neon_purple"
+            android:layout_marginTop="25dp"/>
+
+        <!-- BUTTON RESET SCORE -->
+        <Button
+            android:id="@+id/btnResetScore"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="RESET SCORE"
+            android:textColor="@color/text_white"
+            android:backgroundTint="@color/bg_card_light"
+            android:layout_marginTop="10dp"/>
+
+        <!-- BUTTON BACK -->
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="BACK TO MENU"
+            android:textColor="@color/text_white"
+            android:backgroundTint="@color/bg_card_light"
+            android:layout_marginTop="10dp"
+            android:layout_marginBottom="20dp"/>
+
+    </LinearLayout>
+
+</ScrollView>

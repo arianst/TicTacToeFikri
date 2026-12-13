@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_dark">#100B1D</color>
+    <color name="bg_card">#1D1533</color>
+    <color name="bg_card_light">#291D45</color>
+    <color name="neon_violet">#A855F7</color>
+    <color name="neon_purple">#7C3AED</color>
+    <color name="neon_pink">#E879F9</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_secondary">#B9AFCB</color>
+    <color name="color_x">#C084FC</color>
+    <color name="color_o">#F0ABFC</color>
+    <color name="success">#4ADE80</color>
+    <color name="danger">#FB7185</color>
+</resources>
